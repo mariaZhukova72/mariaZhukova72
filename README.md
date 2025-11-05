@@ -1,16 +1,19 @@
-## Hi there 👋
+# Привет! Я Маша 👋
 
-<!--
-**mariaZhukova72/mariaZhukova72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Обо мне
+Студентка, изучаю программирование и работу с данными. Увлекаюсь Python-разработкой и автоматизацией.
 
-Here are some ideas to get you started:
+## 🛠️ Навыки и технологии
+- **Языки программирования:** Python, C++, SQL
+- **Инструменты:** Git, Docker, WSL, VS Code
+- **Интересы:** Data Science, боты для Telegram, автоматизация
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Мои проекты
+- [hello_git](https://github.com/mariaZhukova72/hello_git) — первый репозиторий с идеями проектов на Python
+
+## 📫 Как связаться
+- Email: mashenka.zhukova.06@mail.ru
+- GitHub: [@mariaZhukova72](https://github.com/mariaZhukova72)
+
+## 🌱 Сейчас изучаю
+Git, работу с API, основы машинного обучения и анализа данных
